@@ -1,0 +1,7 @@
+kitchen_logger/
+│
+├─ log_temperatures.py      ← ton script Python
+├─ credentials.json         ← ton fichier de compte de service Google
+└─ .github/
+    └─ workflows/
+        └─ log_temperatures.yml  ← le fichier GitHub Actions
